@@ -1,0 +1,19 @@
+# 환경 변수 (API 키)
+.env
+
+# 가상환경
+.venv/
+
+# 파이썬 캐시
+__pycache__/
+*.pyc
+*.pyo
+
+# Hugging Face 모델 캐시 (용량 큼)
+hf_models/
+
+# FAISS 인덱스 (런타임 생성)
+faiss_db/
+
+# macOS
+.DS_Store
